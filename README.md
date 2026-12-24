@@ -37,3 +37,6 @@ Python 3.12에서 추가 설치 없이 실행된다. `fetch_official_laws`는 �
 
 ## 출처
 법령과 판례: 법제처 국가법령정보센터. 법령 이력: [legalize-kr](https://github.com/legalize-kr/legalize-kr). 판례 묶음: [woalsdnd/law.go.kr](https://huggingface.co/datasets/woalsdnd/law.go.kr) (MIT)
+
+## 라이선스
+이 저장소의 코드와 문서는 [MIT](LICENSE). 법령과 판례 데이터는 저장소에 들어 있지 않으며, 위 출처의 조건을 따른다.
