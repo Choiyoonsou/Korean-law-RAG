@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 492" width="760" height="492" font-family="system-ui, sans-serif" role="img">
+<title>검색 방법별 Recall@5</title><rect width="760" height="492" fill="#ffffff"/>
+<text x="20" y="28" font-size="17" font-weight="600" fill="#191919">맞는 조문을 5위 안에 찾은 비율 (Recall@5)</text>
+<text x="20" y="48" font-size="12.5" fill="#666666">개발용 질문 40개, 임시 정답 기준. 가는 선은 95% 구간</text>
+<text x="20" y="80" font-size="13.5" fill="#191919">Qwen3-Embedding-8B</text>
+<text x="20" y="95" font-size="11.5" fill="#666666">임베딩, 76억</text>
+<path d="M250 73h242.8a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-242.8z" fill="#c9a3ab"/>
+<path d="M439.0 82H554.5" stroke="#191919" stroke-width="1.5"/>
+<text x="694" y="87" font-size="14" font-weight="600" fill="#191919">59%</text>
+<text x="20" y="124" font-size="13.5" fill="#191919">Qwen3-Embedding-4B</text>
+<text x="20" y="139" font-size="11.5" fill="#666666">임베딩, 40억</text>
+<path d="M250 117h190.2a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-190.2z" fill="#c9a3ab"/>
+<path d="M381.2 126H507.2" stroke="#191919" stroke-width="1.5"/>
+<text x="694" y="131" font-size="14" font-weight="600" fill="#191919">46%</text>
+<text x="20" y="168" font-size="13.5" fill="#191919">arctic-ko + 재순위</text>
+<text x="20" y="183" font-size="11.5" fill="#666666">bge-reranker-v2-m3로 다시 정렬</text>
+<path d="M250 161h158.8a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-158.8z" fill="#c9a3ab"/>
+<path d="M355.0 170H475.8" stroke="#191919" stroke-width="1.5"/>
+<text x="694" y="175" font-size="14" font-weight="600" fill="#191919">39%</text>
+<text x="20" y="212" font-size="13.5" fill="#191919">KURE-v2</text>
+<text x="20" y="227" font-size="11.5" fill="#666666">다중 벡터, 1.5억</text>
+<path d="M250 205h158.8a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-158.8z" fill="#c9a3ab"/>
+<path d="M355.0 214H475.8" stroke="#191919" stroke-width="1.5"/>
+<text x="694" y="219" font-size="14" font-weight="600" fill="#191919">39%</text>
+<text x="20" y="256" font-size="13.5" fill="#191919">BM25 + arctic-ko + 재순위</text>
+<text x="20" y="271" font-size="11.5" fill="#666666">bge-reranker-v2-m3로 다시 정렬</text>
+<path d="M250 249h137.8a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-137.8z" fill="#c9a3ab"/>
+<path d="M334.0 258H454.8" stroke="#191919" stroke-width="1.5"/>
+<text x="694" y="263" font-size="14" font-weight="600" fill="#191919">34%</text>
+<text x="20" y="300" font-size="13.5" fill="#191919">arctic-ko</text>
+<text x="20" y="315" font-size="11.5" fill="#666666">임베딩, 5.7억</text>
+<path d="M250 293h132.5a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-132.5z" fill="#8c1d35"/>
+<path d="M328.8 302H449.5" stroke="#191919" stroke-width="1.5"/>
+<text x="694" y="307" font-size="14" font-weight="600" fill="#191919">33%</text>
+<text x="20" y="344" font-size="13.5" fill="#191919">bge-m3</text>
+<text x="20" y="359" font-size="11.5" fill="#666666">임베딩, 5.7억</text>
+<path d="M250 337h111.5a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-111.5z" fill="#c9a3ab"/>
+<path d="M313.0 346H423.2" stroke="#191919" stroke-width="1.5"/>
+<text x="694" y="351" font-size="14" font-weight="600" fill="#191919">28%</text>
+<text x="20" y="388" font-size="13.5" fill="#191919">BM25 + arctic-ko</text>
+<text x="20" y="403" font-size="11.5" fill="#666666">결합 검색</text>
+<path d="M250 381h85.2a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-85.2z" fill="#c9a3ab"/>
+<path d="M292.0 390H391.8" stroke="#191919" stroke-width="1.5"/>
+<text x="694" y="395" font-size="14" font-weight="600" fill="#191919">21%</text>
+<text x="20" y="432" font-size="13.5" fill="#191919">BM25</text>
+<text x="20" y="447" font-size="11.5" fill="#666666">단어 검색</text>
+<path d="M250 425h38.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-38.0z" fill="#c9a3ab"/>
+<path d="M260.5 434H334.0" stroke="#191919" stroke-width="1.5"/>
+<text x="694" y="439" font-size="14" font-weight="600" fill="#191919">10%</text>
+<path d="M250 66V462" stroke="#999999"/>
+<text x="20" y="482" font-size="11.5" fill="#666666">진한 막대: 비교 기준 arctic-ko</text></svg>

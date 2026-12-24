@@ -1,0 +1,9 @@
+{
+  "max_tokens": 1024,
+  "bge-m3": {"repo": "BAAI/bge-m3", "revision": "5617a9f61b028005a4858fdac845db406aefb181", "kind": "single", "tokens_per_batch": 65536},
+  "arctic-ko": {"repo": "dragonkue/snowflake-arctic-embed-l-v2.0-ko", "revision": "55ec6e9358a56d56af759bc8372e970caf8c305f", "kind": "single", "tokens_per_batch": 65536},
+  "kure-v2": {"repo": "nlpai-lab/KURE-v2", "revision": "ff13f397c01e74eb5eb849b41ebd52c275fcb7c5", "kind": "multi", "tokens_per_batch": 65536},
+  "qwen3-4b": {"repo": "Qwen/Qwen3-Embedding-4B", "revision": "5cf2132abc99cad020ac570b19d031efec650f2b", "kind": "single", "tokens_per_batch": 32768},
+  "qwen3-8b": {"repo": "Qwen/Qwen3-Embedding-8B", "revision": "1d8ad4ca9b3dd8059ad90a75d4983776a23d44af", "kind": "single", "tokens_per_batch": 32768},
+  "reranker": {"repo": "BAAI/bge-reranker-v2-m3", "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e", "kind": "rerank"}
+}

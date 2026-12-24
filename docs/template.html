@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>생활 법률 RAG 진행 기록</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#171314);--ink:light-dark(#1d1416,#f3ecec);--soft:light-dark(#6b5c5f,#b5a6a8);
+--wine:light-dark(#8c1d35,#d9607a);--pale:light-dark(#c9a3ab,#7a4551);--line:light-dark(#e6dcde,#3a2f31);--tint:light-dark(#f8f1f2,#221b1d);--hero:#5f1022}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+.band{padding:clamp(32px,5vw,68px) max(5vw,16px)}.band>*{max-width:1160px;margin-inline:auto}
+.hero{background:var(--hero);color:#fff}.hero h1{font-size:clamp(30px,5vw,50px);line-height:1.15;margin:0 auto 14px;text-wrap:balance}
+.hero p{max-width:1160px;color:#f3d9de}.hero>p{padding-right:min(30%,360px)}
+.gap{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:32px}
+.gap div{background:#fff;color:#1d1416;border-radius:6px;padding:20px 22px}.gap small{display:block;color:#6b5c5f;font-size:14px;margin-bottom:6px}
+.gap mark{background:#f6cdd5;color:inherit;padding:0 3px}.gap p{color:inherit;margin:0;font-size:18px}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.25;margin-top:0;margin-bottom:10px}h3{font-size:18px;margin:0;line-height:1.4}
+.note{color:var(--soft);max-width:1160px}small{font-size:13px;color:var(--soft)}
+a{color:var(--wine)}nav{display:flex;gap:22px;overflow-x:auto;border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}nav a{flex:none;padding:12px 0;text-decoration:none}
+.bar{display:grid;grid-template-columns:260px 1fr 52px;gap:16px;align-items:center;padding:7px 0;position:relative}
+.who small{display:block}.who b{font-weight:600;line-height:1.3}
+.track{position:relative;height:20px;border-left:1px solid var(--soft)}.track i{position:absolute;inset:0 auto 0 0;background:var(--pale);border-radius:0 4px 4px 0}
+.base .track i{background:var(--wine)}.track u{position:absolute;top:9px;height:2px;background:var(--ink)}.value{font-weight:600}
+.bar:hover::after,.bar:focus::after{content:attr(data-tip);position:absolute;right:0;bottom:calc(100% - 6px);background:var(--ink);color:var(--bg);font-size:13px;padding:5px 10px;border-radius:4px;z-index:2}
+.scroll{overflow-x:auto;margin-top:18px}table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}th:first-child{text-align:left}thead th{color:var(--soft);font-weight:500;vertical-align:bottom}tbody th{font-weight:500}
+.ranks{min-width:980px}.ranks thead th{white-space:normal}.ranks tbody th{white-space:normal;min-width:270px;line-height:1.45}.ranks th small{display:block}.hit{font-weight:700;background:var(--tint);color:var(--wine)}.miss{color:var(--soft)}
+.tint{background:var(--tint)}ol.steps{list-style:none;padding:0;margin-block:24px 0}
+.steps li{display:grid;grid-template-columns:260px 1fr;gap:16px;padding:20px 0;border-top:1px solid var(--line)}.steps p{margin:0 0 8px;max-width:70ch}.steps b{margin-right:6px}.problem b{color:var(--wine)}.steps a{font-size:14px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:20px}.cols p{margin:6px 0 0}
+li{margin-bottom:6px}.plain{padding-left:20px}details summary{cursor:pointer;padding:12px 0;color:var(--wine)}
+@media(max-width:720px){.gap,.cols,.steps li{grid-template-columns:1fr}.hero>p{padding-right:0}.gap{gap:12px}.bar{grid-template-columns:1fr 48px}.who{grid-column:1/-1}.steps li{gap:6px}}
+</style>
+</head>
+<body>
+<header class="band hero">
+<h1>$headline</h1>
+<p>$lead</p>
+<div class="gap">
+<div><small>사람이 묻는 말</small><p>전세 계약 끝난 지 두 달 됐는데 <mark>집주인</mark>이 보증금을 안 줘요. <mark>이사 먼저 가도</mark> 되나요?</p></div>
+<div><small>법에 적힌 말, 주택임대차보호법 제3조의3</small><p>임대차가 끝난 후 보증금이 반환되지 아니한 경우 <mark>임차인</mark>은 … <mark>임차권등기명령</mark>을 신청할 수 있다.</p></div>
+</div>
+</header>
+<nav><a href="#bench">벤치마크</a><a href="#steps">걸어온 길</a><a href="#roles">역할</a><a href="#limits">한계</a><a href="#next">다음</a></nav>
+<main>
+<section class="band" id="bench">
+<h2>맞는 조문을 5위 안에 찾은 비율</h2>
+<p class="note">현행 조문 $articles개 전체에서 개발용 질문 $questions개로 쟀다(Recall@5). 막대 위의 가는 선은 95% 구간이다. 진한 막대는 비교 기준으로 정한 arctic-ko다. 정답은 아직 초안이라 <b>임시 점수</b>다.</p>
+<div>$bars</div>
+<p class="note">$verdict</p>
+<div class="scroll">$scores</div>
+<details><summary>질문마다 맞는 조문을 몇 번째로 찾았는지 보기</summary><div class="scroll">$ranks</div></details>
+</section>
+<section class="band tint" id="steps">
+<h2>걸어온 길</h2>
+<p class="note">무엇을 했고, 어떤 문제가 있었고, 어떻게 풀었는지. 선택의 이유는 <a href="$repo/tree/main/decisions">decisions</a>에 더 자세히 있다.</p>
+<ol class="steps">$steps</ol>
+</section>
+<section class="band" id="roles">
+<h2>사람이 정하고, 두 AI가 만들고 검증했다</h2>
+<div class="cols">
+<div><h3>Choiyoonsou</h3><p>주제와 방향 결정, 계획 승인, 데이터 사용 원칙 결정, 질문 말투 확인, 공개 여부 결정</p></div>
+<div><h3>Claude</h3><p>선행 자료 조사, 코드 구현, 질문과 예상 조문 초안, 테스트와 측정</p></div>
+<div><h3>Gemini</h3><p>계획과 데이터 코드를 따로 검수. 1차에서 고칠 점을 지적했고, 고친 뒤 2차에서 통과</p></div>
+</div>
+</section>
+<section class="band tint" id="limits">
+<h2>아직 믿으면 안 되는 부분</h2>
+<ul class="plain">
+<li>예상 조문은 Claude가 적은 초안이다. 다른 맞는 조문을 찾아도 오답으로 센다. 예를 들어 잘못 보낸 돈을 묻는 질문에서 착오송금 반환 지원 조문(예금자보호법 제39조의2)을 찾은 것도 지금은 오답이다.</li>
+<li>질문이 $questions개뿐이라 몇 % 차이로는 순위를 말할 수 없다.</li>
+<li>판례 검색은 정답이 없어 아직 재지 않았다.</li>
+<li>조문 $unconfirmed개는 지금 시행 중인지 확실하지 않아 따로 표시했다.</li>
+<li>학습에 쓸 임대차 판례는 $lease건, 근로 판례는 $labor건뿐이다.</li>
+</ul>
+</section>
+<section class="band" id="next">
+<h2>다음에 할 일</h2>
+<ol class="plain">
+<li>최종 평가 질문 200개를 만들고 잠근다.</li>
+<li>모든 모델이 찾은 조문을 모아 Claude와 Gemini가 따로 정답을 판정하고, 의견이 갈리면 사람이 정한다.</li>
+<li>학습용 질문을 만들어 검색 모델을 파인튜닝하고 같은 방법으로 다시 잰다.</li>
+<li>찾은 조문과 판례만 근거로 답하고 출처를 붙이는 답변 기능을 만든다.</li>
+</ol>
+<p class="note">이 프로젝트는 법률 자문이 아니다. 실제 문제는 변호사나 대한법률구조공단과 상담해야 한다. 법령과 판례 출처는 법제처 국가법령정보센터. 코드는 <a href="$repo">GitHub</a>에 있다(MIT).</p>
+</section>
+</main>
+</body>
+</html>
