@@ -1,0 +1,26 @@
+{
+  "all": {
+    "dev": 2513,
+    "excluded": 15596,
+    "test": 8555,
+    "train": 57796
+  },
+  "civil_with_summary_and_article": {
+    "dev": 658,
+    "excluded": 5298,
+    "test": 2279,
+    "train": 14070
+  },
+  "근로": {
+    "dev": 13,
+    "excluded": 161,
+    "test": 53,
+    "train": 268
+  },
+  "임대차": {
+    "dev": 10,
+    "excluded": 69,
+    "test": 28,
+    "train": 180
+  }
+}

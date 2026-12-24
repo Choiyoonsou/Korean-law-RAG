@@ -18,6 +18,7 @@ if [ -d tests ]; then step "테스트" "$PYTHON" -m unittest discover -q -s test
 if [ -f .locked ]; then step "잠긴 파일" sha256sum -c --quiet .locked; fi
 step "인증키 노출" secrets_absent
 if [ -f data/clean/precedents_v1.jsonl ]; then step "판례 데이터" "$PYTHON" -m scripts.check_precedents data/clean/precedents_v1.jsonl; else echo "없음: 판례 데이터 (README의 준비 순서 참고)"; fi
+if [ -f data/clean/split_v1.json ]; then step "법령, 연결, 분할" "$PYTHON" -m scripts.check_statutes data/clean questions/dev_v1.jsonl; else echo "없음: 법령 데이터 (README의 준비 순서 참고)"; fi
 
 [ "$fail" -eq 0 ] && echo "모든 검사 통과" || echo "검사 실패"
 exit "$fail"

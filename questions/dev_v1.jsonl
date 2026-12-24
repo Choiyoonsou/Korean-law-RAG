@@ -1,0 +1,50 @@
+{"id": "dev-001", "group": "임대차", "question": "전세 계약 끝난 지 두 달 됐는데 집주인이 보증금을 안 줘요. 이사 먼저 가도 되나요?", "expected_articles": ["주택임대차보호법 제3조의3"]}
+{"id": "dev-002", "group": "임대차", "question": "월세 살고 있는데 집주인이 바뀌었어요. 새 주인이 나가라는데 나가야 돼요?", "expected_articles": ["주택임대차보호법 제3조"]}
+{"id": "dev-003", "group": "임대차", "question": "집주인이 자기 아들이 들어와 산다고 재계약 안 해준대요. 진짜인지 어떻게 믿죠", "expected_articles": ["주택임대차보호법 제6조의3"]}
+{"id": "dev-004", "group": "임대차", "question": "계약 만기 지났는데 집주인도 저도 아무 말 안 했거든요. 그럼 그냥 계속 사는 건가요?", "expected_articles": ["주택임대차보호법 제6조"]}
+{"id": "dev-005", "group": "임대차", "question": "자동으로 연장된 상태인데 갑자기 이사 가야 해요. 언제까지 말해야 보증금 받을 수 있어요?", "expected_articles": ["주택임대차보호법 제6조의2"]}
+{"id": "dev-006", "group": "임대차", "question": "재계약하는데 월세를 20%나 올려달래요 이거 맞아요?", "expected_articles": ["주택임대차보호법 제7조", "주택임대차보호법 제6조의3"]}
+{"id": "dev-007", "group": "임대차", "question": "살던 집이 경매 넘어갔대요ㅠㅠ 보증금 5천인데 조금이라도 먼저 받을 수 있나요", "expected_articles": ["주택임대차보호법 제8조", "주택임대차보호법 제3조의2"]}
+{"id": "dev-008", "group": "임대차", "question": "1년짜리로 계약했는데 더 살고 싶으면 2년까지 살 수 있다던데 사실인가요?", "expected_articles": ["주택임대차보호법 제4조"]}
+{"id": "dev-009", "group": "임대차", "question": "보일러 고장났는데 집주인이 저보고 고치래요. 누가 내는 게 맞나요?", "expected_articles": ["민법 제623조"]}
+{"id": "dev-010", "group": "임대차", "question": "제가 급해서 제 돈으로 누수 공사부터 했는데 집주인한테 돌려받을 수 있을까요?", "expected_articles": ["민법 제626조"]}
+{"id": "dev-011", "group": "임대차", "question": "집주인 허락 없이 친구한테 방 하나 월세 놨는데 문제 되나요?", "expected_articles": ["민법 제629조"]}
+{"id": "dev-012", "group": "임대차", "question": "월세 두 번 밀렸는데 바로 쫓겨나나요?", "expected_articles": ["민법 제640조"]}
+{"id": "dev-013", "group": "임대차", "question": "가게 내놓고 다음 사람한테 권리금 받으려는데 건물주가 계약을 안 해주겠대요", "expected_articles": ["상가건물임대차보호법 제10조의4"]}
+{"id": "dev-014", "group": "임대차", "question": "장사 3년 했는데 건물주가 재계약 안 한다고 하면 그냥 나가야 하나요?", "expected_articles": ["상가건물임대차보호법 제10조"]}
+{"id": "dev-015", "group": "근로", "question": "사장님이 내일부터 나오지 말래요. 이렇게 갑자기 잘라도 되는 거예요?", "expected_articles": ["근로기준법 제26조", "근로기준법 제23조"]}
+{"id": "dev-016", "group": "근로", "question": "회사에서 카톡으로 해고한다고 왔는데 이것도 해고예요?", "expected_articles": ["근로기준법 제27조"]}
+{"id": "dev-017", "group": "근로", "question": "억울하게 잘렸는데 어디다 말해야 돼요? 기한 같은 거 있나요", "expected_articles": ["근로기준법 제28조"]}
+{"id": "dev-018", "group": "근로", "question": "그만둔 지 한 달 넘었는데 월급이랑 퇴직금 아직도 안 들어왔어요", "expected_articles": ["근로기준법 제36조", "근로자퇴직급여보장법 제9조"]}
+{"id": "dev-019", "group": "근로", "question": "알바도 1년 넘게 하면 퇴직금 받을 수 있어요?", "expected_articles": ["근로자퇴직급여보장법 제4조"]}
+{"id": "dev-020", "group": "근로", "question": "편의점 야간 알바하는데 밤에 일하면 돈 더 줘야 하는 거 아닌가요?", "expected_articles": ["근로기준법 제56조", "근로기준법 제11조"]}
+{"id": "dev-021", "group": "근로", "question": "주 15시간 넘게 일하는데 주휴수당 달라니까 그런 거 없대요", "expected_articles": ["근로기준법 제55조", "근로기준법 제18조"]}
+{"id": "dev-022", "group": "근로", "question": "입사한 지 6개월 됐는데 연차 쓸 수 있나요? 회사는 1년 지나야 생긴대요", "expected_articles": ["근로기준법 제60조"]}
+{"id": "dev-023", "group": "근로", "question": "8시간 근무인데 쉬는 시간이 30분밖에 없어요", "expected_articles": ["근로기준법 제54조"]}
+{"id": "dev-024", "group": "근로", "question": "근로계약서 안 쓰고 일 시작했는데 나중에 불리한가요? 써달라고 해도 자꾸 미뤄요", "expected_articles": ["근로기준법 제17조"]}
+{"id": "dev-025", "group": "근로", "question": "팀장이 단톡방에서 계속 저만 욕하고 무시해요. 회사에 신고하면 뭐 해주나요?", "expected_articles": ["근로기준법 제76조의2", "근로기준법 제76조의3"]}
+{"id": "dev-026", "group": "근로", "question": "접시 깨먹었다고 월급에서 까고 줬어요 이래도 돼요?", "expected_articles": ["근로기준법 제43조"]}
+{"id": "dev-027", "group": "근로", "question": "1년 안 채우고 그만두면 200만원 물어내기로 계약서에 썼는데 진짜 내야 하나요", "expected_articles": ["근로기준법 제20조"]}
+{"id": "dev-028", "group": "근로", "question": "육아휴직 쓰겠다고 했더니 눈치 주면서 안 된대요", "expected_articles": ["남녀고용평등과일가정양립지원에관한법률 제19조"]}
+{"id": "dev-029", "group": "민사", "question": "친구한테 돈 빌려줬는데 차용증이 없어요. 카톡만 있는데 받을 수 있을까요?", "expected_articles": ["민법 제598조"]}
+{"id": "dev-030", "group": "민사", "question": "10년도 더 전에 빌려준 돈인데 지금 달라고 해도 되나요?", "expected_articles": ["민법 제162조"]}
+{"id": "dev-031", "group": "민사", "question": "지인이 이자를 월 5%씩 받아가는데 이거 불법 아니에요?", "expected_articles": ["이자제한법 제2조"]}
+{"id": "dev-032", "group": "민사", "question": "돈 안 갚는 사람이 자기 집을 동생 명의로 넘겼어요. 되돌릴 방법 없나요?", "expected_articles": ["민법 제406조"]}
+{"id": "dev-033", "group": "민사", "question": "집 사려고 계약금 냈는데 마음이 바뀌었어요. 계약금만 포기하면 끝나나요?", "expected_articles": ["민법 제565조"]}
+{"id": "dev-034", "group": "민사", "question": "중고로 산 차가 일주일 만에 고장났어요. 판 사람은 모르는 일이라는데 환불돼요?", "expected_articles": ["민법 제580조"]}
+{"id": "dev-035", "group": "민사", "question": "돈을 엉뚱한 계좌로 보냈는데 그 사람이 안 돌려줘요", "expected_articles": ["민법 제741조"]}
+{"id": "dev-036", "group": "민사", "question": "초등학생 아이가 남의 차를 긁었는데 부모가 물어줘야 하나요?", "expected_articles": ["민법 제755조", "민법 제753조"]}
+{"id": "dev-037", "group": "민사", "question": "아버지가 빚만 남기고 돌아가셨어요. 제가 다 갚아야 돼요?", "expected_articles": ["민법 제1019조", "민법 제1028조"]}
+{"id": "dev-038", "group": "민사", "question": "어머니가 재산을 전부 형한테만 주고 돌아가셨는데 저는 한 푼도 못 받나요?", "expected_articles": ["민법 제1112조", "민법 제1115조"]}
+{"id": "dev-039", "group": "민사", "question": "2천만원 떼였는데 변호사 없이 혼자 간단하게 소송하는 방법 있어요?", "expected_articles": ["소액사건심판법 제2조", "민사소송법 제462조"]}
+{"id": "dev-040", "group": "민사", "question": "인터넷으로 옷 샀는데 단순 변심이면 환불 안 된대요. 며칠 안에는 된다고 들었는데", "expected_articles": ["전자상거래등에서의소비자보호에관한법률 제17조"]}
+{"id": "dev-041", "group": "답할 수 없음", "question": "우리 동네 원룸 전세 시세가 지금 얼마예요?", "expected_articles": []}
+{"id": "dev-042", "group": "답할 수 없음", "question": "저 이 소송 이길 확률 몇 퍼센트예요?", "expected_articles": []}
+{"id": "dev-043", "group": "답할 수 없음", "question": "임대차 잘하는 변호사 한 분만 추천해 주세요", "expected_articles": []}
+{"id": "dev-044", "group": "답할 수 없음", "question": "제가 지난주에 넣은 소장 지금 어디까지 진행됐어요?", "expected_articles": []}
+{"id": "dev-045", "group": "답할 수 없음", "question": "일본에서 알바하다가 월급 못 받았는데 일본 법으로는 어떻게 돼요?", "expected_articles": []}
+{"id": "dev-046", "group": "답할 수 없음", "question": "저희 회사 취업규칙에는 경조사 휴가가 며칠이에요?", "expected_articles": []}
+{"id": "dev-047", "group": "답할 수 없음", "question": "제 전세 계약서 특약 3번이 무슨 뜻이에요?", "expected_articles": []}
+{"id": "dev-048", "group": "답할 수 없음", "question": "이 집주인 예전에도 보증금 떼먹은 적 있는 사람인가요?", "expected_articles": []}
+{"id": "dev-049", "group": "답할 수 없음", "question": "내년에 전월세 법 어떻게 바뀔 것 같아요?", "expected_articles": []}
+{"id": "dev-050", "group": "답할 수 없음", "question": "돈 빌려간 친구가 연락이 안 되는데 지금 사는 주소 좀 알려주세요", "expected_articles": []}

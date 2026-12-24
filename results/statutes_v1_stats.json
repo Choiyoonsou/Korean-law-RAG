@@ -1,0 +1,12 @@
+{
+  "laws_commit": "2719a40f1e34f5af87813421618786f296fe8c8e",
+  "as_of": "2026-12-24",
+  "laws": {
+    "excluded": 21,
+    "mirror": 4433,
+    "mirror_overlapping": 360,
+    "official": 877
+  },
+  "articles": 194598,
+  "unconfirmed_articles": 17025
+}
