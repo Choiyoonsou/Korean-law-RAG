@@ -1,0 +1,39 @@
+# 비밀 값
+.env*
+*.key
+*.pem
+credentials*.json
+.private-words
+
+# 작업용 내부 문서 (공개 문서는 README.md, decisions/, docs/)
+CLAUDE.md
+CLAUDE.local.md
+GEMINI.md
+HANDOFF.md
+.claude/
+.gemini/
+.gemini-review-ok
+plans/
+legacy/
+
+# 데이터, 모델, 로그
+data/
+models/
+checkpoints/
+index/
+logs/
+wandb/
+*.log
+*.safetensors
+*.gguf
+*.pt
+*.npy
+*.npz
+*.parquet
+
+# 자동 생성
+__pycache__/
+.venv/
+.vscode/
+.idea/
+.DS_Store
